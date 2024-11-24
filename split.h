@@ -35,3 +35,23 @@ TreeNode *split_linear(DataElement *data, int size);
  * @return Pointer to the root of the binary tree.
  */
 TreeNode *split_binary(DataElement *data, int start, int end);
+
+/**
+ * @brief Groups data into a balanced hierarchical tree based on value.
+ * @param data The input data array.
+ * @param size The number of elements in the data array.
+ * @param branching The number of sub-groups to create.
+ * @return Pointer to the root of the balanced tree.
+ */
+TreeNode *split_balanced(DataElement *data, int size, int branching);
+
+/**
+ * @brief Groups data into a hierarchical tree based on path-like labels.
+ * @param data The input data array.
+ * @param size The number of elements in the data array.
+ * @param separator The character used to separate components in the labels.
+ * @return Pointer to the root of the path-based tree.
+ */
+TreeNode *split_pathbased(DataElement *data, int size, const char *separator);
+
+#endif // SPLIT_H
