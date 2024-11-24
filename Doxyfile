@@ -1,0 +1,16 @@
+# Doxyfile for generating documentation
+
+PROJECT_NAME           = "Treemap Project"
+OUTPUT_DIRECTORY       = ./docs
+CREATE_SUBDIRS         = YES
+QUIET                  = NO
+WARN_IF_UNDOCUMENTED   = YES
+WARN_AS_ERROR          = NO
+EXTRACT_ALL            = YES
+RECURSIVE              = YES
+INPUT                  = . # Path to your source files
+FILE_PATTERNS          = *.c *.h
+EXCLUDE_PATTERNS       = test*
+GENERATE_HTML          = YES
+HTML_OUTPUT            = html
+GENERATE_LATEX         = NO
