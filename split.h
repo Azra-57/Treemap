@@ -26,3 +26,12 @@ typedef struct TreeNode {
  * @return Pointer to the root of the linear tree.
  */
 TreeNode *split_linear(DataElement *data, int size);
+
+/**
+ * @brief Creates a binary split of the data array into a hierarchical tree.
+ * @param data The input data array.
+ * @param start The start index for splitting.
+ * @param end The end index for splitting.
+ * @return Pointer to the root of the binary tree.
+ */
+TreeNode *split_binary(DataElement *data, int start, int end);
