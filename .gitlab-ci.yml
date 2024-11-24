@@ -1,0 +1,46 @@
+default:
+  image: debian:bullseye
+
+before_script:
+  - apt-get update -y
+  - apt-get install -y build-essential valgrind doxygen check libsqlite3-dev
+
+stages:
+  - build
+  - test
+  - memcheck
+  - documentation
+
+variables:
+  CC: gcc
+  CFLAGS: -Wall -Wextra -Werror -g
+
+build:
+  stage: build
+  script:
+    - make all
+  artifacts:
+    paths:
+      - treemap
+
+test:
+  stage: test
+  script:
+    - make test
+  artifacts:
+    when: always
+
+memcheck:
+  stage: memcheck
+  script:
+    - make memcheck
+  allow_failure: true
+
+documentation:
+  stage: documentation
+  script:
+    - make doc
+  artifacts:
+    paths:
+      - docs/html
+    expire_in: 1 week # Les artefacts seront disponibles pendant une semaine
