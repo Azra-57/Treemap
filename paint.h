@@ -15,3 +15,11 @@
  */
 void paint_vector(TreeNode *root, const char *params);
 
+/**
+ * @brief Paints the tree structure into a raster (PGM) format.
+ * @param root The root of the tree.
+ * @param params Parameters for the raster format (width:height).
+ */
+void paint_raster(TreeNode *root, const char *params);
+
+#endif // PAINT_H
