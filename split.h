@@ -10,3 +10,4 @@ typedef struct TreeNode {
     int child_count;     
 } TreeNode;
 
+TreeNode *split_linear(DataElement *data, int size);
