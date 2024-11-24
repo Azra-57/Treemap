@@ -1,4 +1,7 @@
-#include <stdio.h>
+#include <stdlib.h>
+#include <stdio.h> // For perror
+#include <string.h> // For strdup
+#include "split.h"
 
 // Helper function to create a TreeNode
 static TreeNode *create_node(double value) {
@@ -48,4 +51,3 @@ TreeNode *split_binary(DataElement *data, int start, int end) {
 
     return root;
 }
-
