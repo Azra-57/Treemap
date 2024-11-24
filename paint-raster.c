@@ -114,4 +114,3 @@ void paint_raster(TreeNode *root, const char *params) {
 
     printf("Raster image written to output.pgm\n");
 }
-

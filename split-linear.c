@@ -52,6 +52,7 @@ TreeNode *linear_split_recursive(DataElement *data, int size) {
     return root;
 }
 
+// Main function for linear splitting
 TreeNode *split_linear(DataElement *data, int size) {
     return linear_split_recursive(data, size);
 }

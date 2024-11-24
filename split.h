@@ -13,10 +13,10 @@
  * @brief Represents a node in the hierarchical tree structure.
  */
 typedef struct TreeNode {
-    double value;              /**< The sum of values for this node. */   
-    char *label;               /**< The label associated with the node (optional). */
-    struct TreeNode **children;/**< Array of child nodes (if any). */ 
-    int child_count;            /**< Number of children for this node. */
+    double value;             /**< The sum of values for this node. */
+    char *label;              /**< The label associated with the node (optional). */
+    struct TreeNode **children; /**< Array of child nodes (if any). */
+    int child_count;          /**< Number of children for this node. */
 } TreeNode;
 
 /**

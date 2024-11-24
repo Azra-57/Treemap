@@ -36,7 +36,7 @@ DataElement *read_plain_file(const char *filename, int *size) {
 
         int result = fscanf(file, "%lf %49[^\n]", &data[*size].value, data[*size].label);
         if (result == EOF) {
-            free(data[*size].label);  //Free unused memory for the last element
+            free(data[*size].label);  // Free unused memory for the last element
             break;
         }
         if (result != 2) {

@@ -43,5 +43,3 @@ DataElement *read_text_file(const char *filename, const char *colsep, int valcol
  * @return Pointer to the array of DataElement structures.
  */
 DataElement *read_sql_database(const char *database, const char *table, const char *valname, const char *labname, int *size);
-
-
